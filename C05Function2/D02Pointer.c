@@ -30,6 +30,8 @@ int main()
 	
 	printf("\nEnter new value for no: ");
 	scanf("%d", ptr);
+	//&no & ptr both are same
+	//because &no is address of variable no & ptr is having the address of no
 	
 	printf("\n---------- New value of no via accepting a valaue via pointer --------");
 	
