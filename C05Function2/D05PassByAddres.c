@@ -17,6 +17,7 @@ int main()
 	printf("\n1st number: %d", no1);
 	printf("\n2nd number: %d", no2);
 	
+	getch();
 	return 0;
 }
 void swapNumbers(int* ptr1, int* ptr2)
