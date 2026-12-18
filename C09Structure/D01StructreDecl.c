@@ -35,5 +35,7 @@ int main()
 	printf("\nStudent Name : %s", s2.stName);
 	printf("\nAverage Marks: %.2f", s2.marks);
 	
+	printf("\nSize of Student: %d", sizeof(s2));
+	
 	return 0;
 }
