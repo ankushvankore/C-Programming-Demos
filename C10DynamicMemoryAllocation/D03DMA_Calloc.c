@@ -19,5 +19,7 @@ int main()
 		printf("\n%d", age[i]);
 	}
 	
+	free(age*);
+	
 	return 0;
 }
