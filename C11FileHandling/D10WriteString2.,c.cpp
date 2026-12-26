@@ -2,7 +2,7 @@
 
 int main()
 {
-	FILE* fp = fopen("StringFile.txt", "w");
+	FILE* fp = fopen("StringFile.txt", " ");
 	char str[50];
 	
 	printf("\nEnter a string: ");
